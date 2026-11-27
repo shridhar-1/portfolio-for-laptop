@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>R&amp;D &amp; Software Archives // Shridhar Madival ECE</title>
+  <meta name="description" content="Complete archive of embedded hardware, LoRa IoT, analog switching circuits, Agentic AI, and full-stack web projects by Shridhar Madival." />
+  <link rel="icon" type="image/jpeg" href="assets/avatar.jpg?v=2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+
+  <a class="skip-link" href="#archive-main">Skip to project archive</a>
+  <div id="scroll-progress-bar" aria-hidden="true"></div>
+
+  <div id="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-outline" aria-hidden="true">
+    <div id="cursor-ring-outer"></div>
+    <div id="cursor-ring-inner"></div>
+  </div>
+
+  <canvas id="webgl-canvas" aria-hidden="true"></canvas>
+  <canvas id="neural-canvas" aria-hidden="true"></canvas>
+
+  <nav class="site-nav" aria-label="Archive navigation">
+    <div class="glass-panel nav-shell">
+      <a class="brand-link" href="index.html">
+        <div class="brand-avatar-ring">
+          <div class="brand-avatar-orbit" aria-hidden="true"></div>
+          <img src="assets/avatar.jpg?v=2" alt="Shridhar Madival" class="brand-avatar-img" />
+        </div>
+        <div>
+          <span class="brand-title">SM<sup>.ECE</sup></span>
+          <span class="brand-status">ARCHIVE // VAULT</span>
+        </div>
+      </a>
+
+      <div class="nav-links-desktop">
+        <a class="nav-link" href="index.html">&larr; /MISSION_CONTROL</a>
+        <a class="nav-link nav-active" href="projects.html">/ALL_PROJECTS</a>
+        <a class="nav-link nav-link--accent-yellow" href="certificates.html">/CREDENTIALS</a>
+        <a class="nav-cta-btn" href="index.html#contact"><span>INIT_CONTACT</span></a>
+      </div>
+
+      <button type="button" class="mobile-menu-toggle" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <div class="glass-panel mobile-drawer" id="mobile-menu">
+      <a href="index.html">&larr; MISSION CONTROL</a>
+      <a href="projects.html">&gt; ALL PROJECTS</a>
+      <a href="certificates.html">&gt; CREDENTIALS VAULT</a>
+      <a href="index.html#contact">&gt; INIT_CONTACT</a>
+    </div>
+  </nav>
+
+  <main id="archive-main" class="page-container" style="padding-top: var(--space-18);">
+    <section class="hud-section reveal-on-scroll visible" style="padding-top: var(--space-15);">
+      <h1 class="section-heading" style="margin-bottom: var(--space-9);">
+        <span class="section-index">// COMPLETE REPOSITORY LOGS</span>
+        R&amp;D &amp; SOFTWARE <span class="grad-cyan-green">ARCHIVES</span>
+      </h1>
+      <p class="modal-body-copy" style="text-align: center; max-width: 720px; margin: 0 auto var(--space-13);">
+        Every hardware prototype, civic-tech platform, healthcare digital twin, and student utility shipped by Shridhar Madival across embedded electronics and full-stack software.
+      </p>
+
+      <!-- Interactive Category Filters -->
+      <div class="filter-bar" role="toolbar" aria-label="Filter projects by engineering domain">
+        <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">ALL BUILDS (11)</button>
+        <button type="button" class="filter-chip" data-filter="hardware" aria-pressed="false">HARDWARE &amp; IOT</button>
+        <button type="button" class="filter-chip" data-filter="ai" aria-pressed="false">AGENTIC AI &amp; HEALTH</button>
+        <button type="button" class="filter-chip" data-filter="web" aria-pressed="false">WEB &amp; CIVIC SYSTEMS</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- 1. Sagar Raksha -->
+        <article class="glass-panel holo-shimmer tilt-card project-card" data-category="hardware">
+          <div class="project-thumb-wrap">
+            <span class="project-status-chip">LORA HARDWARE</span>
+            <img src="assets/project-sagar-raksha.jpg" alt="Sagar Raksha marine distress transceiver" />
+            <div class="project-hover-overlay">
+              <button type="button" data-case="sagar-raksha" class="overlay-trigger-btn">RADAR SPEC</button>
+            </div>
+          </div>
+          <div class="project-body">
+            <h2 class="project-title">Sagar Raksha</h2>
+            <p class="project-desc">Off-grid LoRa marine safety &amp; emergency SOS transceiver system paired with an Android monitoring interface for coastal fishermen.</p>
+            <div class="project-tags-footer">
+              <div class="project-tag-list"><span class="project-tag">LoRa RF</span><span class="project-tag">ESP32</span><span class="project-tag">Android</span></div>
+              <a href="https://github.com/shridhar-1/Sagar-Raksha-Android-Interface-" target="_blank" rel="noopener noreferrer" class="icon-mini-link" aria-label="Sagar Raksha GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Class-D PWM Amplifier -->
+        <article class="glass-panel holo-shimmer tilt-card project-card" data-category="hardware">
+          <div class="project-thumb-wrap">
+            <span class="project-status-chip">ANALOG / PWM</span>
+            <img src="assets/project-class-d.jpg" alt="Class-D PWM audio power amplifier hardware" />
+            <div class="project-hover-overlay">
+              <button type="button" data-case="class-d" class="overlay-trigger-btn">CIRCUIT SPEC</button>
+            </div>
+          </div>
+          <div class="project-body">
+            <h2 class="project-title">Class-D Audio Amplifier</h2>
+            <p class="project-desc">Discrete NE555 PWM modulator + BD139/BD140 switching push-pull power stage + passive LC filter built &amp; verified for EPC (BEC303).</p>
+            <div class="project-tags-footer">
+              <div class="project-tag-list"><span class="project-tag">NE555</span><span class="project-tag">BD139/140</span><span class="project-tag">Multisim</span></div>
+              <button type="button" data-case="class-d" class="icon-mini-link" aria-label="Inspect Class-D schematic"><i class="fas fa-project-diagram"></i></button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Smart Door Lock -->
+        <article class="glass-panel holo-shimmer tilt-card project-card" data-category="hardware">
+          <div class="project-thumb-wrap">
+            <span class="project-status-chip">EMBEDDED SECURITY</span>
+            <img src="assets/project-doorlock.jpg" alt="Smart door lock USB-OTG hardware" />
+            <div class="project-hover-overlay">
+              <button type="button" data-case="doorlock" class="overlay-trigger-btn">HARDWARE SPEC</button>
+            </div>
+          </div>
+          <div class="project-body">
+            <h2 class="project-title">Smart Door Lock</h2>
+            <p class="project-desc">Biometric/PIN Android mobile bridge over USB-OTG driving an ATmega328P microcontroller and 12V electronic solenoid latch.</p>
+            <div class="project-tags-footer">
+              <div class="project-tag-list"><span class="project-tag">ATmega328P</span><span class="project-tag">USB-OTG</span><span class="project-tag">12V Solenoid</span></div>
+              <a href="https://github.com/shridhar-1" target="_blank" rel="noopener noreferrer" class="icon-mini-link" aria-label="GitHub profile"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Project Netra -->
+        <article class="glass-panel holo-shimmer tilt-card project-card" data-category="ai web">
+          <div class="project-thumb-wrap">
+            <span class="project-status-chip">KSP DATATHON '26</span>
+            <img src="assets/project-netra.jpg" alt="Project Netra civic intelligence" />
+            <div class="project-hover-overlay">
+              <a href="https://project-rainfall-60075406816.development.catalystserverless.in/app/" target="_blank" rel="noopener noreferrer" class="overlay-trigger-btn">LIVE APP</a>
+              <button type="button" data-case="project-netra" class="overlay-trigger-btn">BRIEF</button>
+            </div>
+          </div>
+          <div class="project-body">
+            <h2 class="project-title">Project Netra (Cyber Eye)</h2>
+            <p class="project-desc">Serverless police FIR crime-intelligence platform with Kannada &amp; English query, district pattern surfacing, and Agent VEDA briefings.</p>
+            <div class="project-tags-footer">
+              <div class="project-tag-list"><span class="project-tag">Zoho Catalyst</span><span class="project-tag">Agentic AI</span></div>
+              <a href="https://github.com/shridhar-1/Project-Netra" target="_blank" rel="noopener noreferrer" class="icon-mini-link" aria-label="Project Netra GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. VTU CGPA Pro -->
+        <article class="glass-panel holo-shimmer tilt-card project-card" data-category="web">
+          <div class="project-thumb-wrap">
+            <span class="project-status-chip">LIVE APP</span>
+            <img src="assets/project-vtu.jpg" alt="VTU CGPA Calculator UI" />
+            <div class="project-hover-overlay">
+              <a href="https://vtu-sgpa-cgpa-calculator.onrender.com/" target="_blank" rel="noopener noreferrer" class="overlay-trigger-btn">OPEN APP</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h2 class="project-title">VTU CGPA Pro</h2>
+            <p class="project-desc">Automated VTU result PDF parser and SGPA/CGPA dashboard serving engineering students with instant CBCS grade analytics.</p>
+            <div class="project-tags-footer">
+              <div class="project-tag-list"><span class="project-tag">Python</span><span class="project-tag">Flask</span><span class="project-tag">UI/UX</span></div>
+              <a href="https://github.com/shridhar-1/VTU-SGPA-CGPA-CALCULATOR" target="_blank" rel="noopener noreferrer" class="icon-mini-link" aria-label="VTU CGPA GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. MediKiosk -->
+        <article class="glass-panel holo-shimmer tilt-card project-card" data-category="ai web">
+          <div class="project-thumb-wrap">
+            <span class="project-status-chip">LIVE KIOSK</span>
+            <img src="assets/project-medikiosk.jpg" alt="MediKiosk hospital terminal" />
+            <div class="project-hover-overlay">
+              <a href="https://medi-kiosk-tau.vercel.app/" target="_blank" rel="noopener noreferrer" class="overlay-trigger-btn">OPEN KIOSK</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h2 class="project-title">MediKiosk</h2>
+            <p class="project-desc">Multilingual English/Hindi hospital self-check-in kiosk with DPDP consent logging and pre-visit AI clinical summaries for physicians.</p>
+            <div class="project-tags-footer">
+              <div class="project-tag-list"><span class="project-tag">Healthcare AI</span><span class="project-tag">Vercel</span></div>
+              <a href="https://github.com/shridhar-1/MediKiosk" target="_blank" rel="noopener noreferrer" class="icon-mini-link" aria-label="MediKiosk GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. GlucoTwin (MediTwin) -->
+        <article class="glass-panel holo-shimmer tilt-card project-card" data-category="ai">
+          <div class="project-body">
+            <div style="display:flex; justify-content:space-between; margin-bottom: var(--space-6);">
+              <span class="welcome-tag welcome-tag--cyan">SUMMIT 2026</span>
+              <a href="https://meditwin-fawn.vercel.app/" target="_blank" rel="noopener noreferrer" class="icon-mini-link" aria-label="GlucoTwin live demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+            <h2 class="project-title">GlucoTwin (MediTwin)</h2>
+            <p class="project-desc">AI-powered Digital Twin for Type 2 Diabetes glycemic trajectory modeling — Happiest Health Digital Twin Challenge 2026, Bengaluru.</p>
+            <div class="project-tags-footer">
+              <div class="project-tag-list"><span class="project-tag">Digital Twin</span><span class="project-tag">Team Lead</span></div>
+              <a href="https://github.com/shridhar-1/MediTwin" target="_blank" rel="noopener noreferrer" class="icon-mini-link" aria-label="MediTwin GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8. DRISHTIQ -->
+        <article class="glass-panel holo-shimmer tilt-card project-card" data-category="ai web">
+          <div class="project-body">
+            <div style="display:flex; justify-content:space-between; margin-bottom: var(--space-6);">
+              <span class="welcome-tag welcome-tag--green">TECHGIUM #14028</span>
+              <a href="https://viewerawarestreaming.vercel.app/" target="_blank" rel="noopener noreferrer" class="icon-mini-link" aria-label="DRISHTIQ live demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+            <h2 class="project-title">DRISHTIQ Streaming</h2>
+            <p class="project-desc">Viewer-aware adaptive streaming engine ("Personalized Quality per Megabyte") developed with the AITM Bhatkal L&amp;T TECHgium R&amp;D team.</p>
+            <div class="project-tags-footer">
+              <div class="project-tag-list"><span class="project-tag">Streaming QoE</span><span class="project-tag">TECHgium</span></div>
+              <a href="https://github.com/shridhar-1/Viewer-Aware-Streaming-Personalized-Quality-per-Megabyte" target="_blank" rel="noopener noreferrer" class="icon-mini-link" aria-label="DRISHTIQ GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 9. GramaCare -->
+        <article class="glass-panel holo-shimmer tilt-card project-card" data-category="ai web">
+          <div class="project-body">
+            <div style="display:flex; justify-content:space-between; margin-bottom: var(--space-6);">
+              <span class="welcome-tag welcome-tag--purple">RURAL HEALTH</span>
+              <a href="https://gramacare-rural-healthcare-platform.vercel.app/" target="_blank" rel="noopener noreferrer" class="icon-mini-link" aria-label="GramaCare live demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+            <h2 class="project-title">GramaCare Platform</h2>
+            <p class="project-desc">Rural healthcare access and triage platform designed for low-bandwidth community health touchpoints across semi-urban and rural India.</p>
+            <div class="project-tags-footer">
+              <div class="project-tag-list"><span class="project-tag">Public Health</span><span class="project-tag">Web App</span></div>
+              <a href="https://github.com/shridhar-1/gramacare-rural-healthcare-platform" target="_blank" rel="noopener noreferrer" class="icon-mini-link" aria-label="GramaCare GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 10. RojiSetu -->
+        <article class="glass-panel holo-shimmer tilt-card project-card" data-category="web">
+          <div class="project-body">
+            <div style="display:flex; justify-content:space-between; margin-bottom: var(--space-6);">
+              <span class="welcome-tag welcome-tag--cyan">CIVIC PLATFORM</span>
+              <a href="https://rojisetu.vercel.app/" target="_blank" rel="noopener noreferrer" class="icon-mini-link" aria-label="RojiSetu live demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+            <h2 class="project-title">RojiSetu</h2>
+            <p class="project-desc">Digital livelihood &amp; local opportunity bridge connecting workers and community employers through a streamlined mobile-first interface.</p>
+            <div class="project-tags-footer">
+              <div class="project-tag-list"><span class="project-tag">Civic Web</span><span class="project-tag">Vercel</span></div>
+              <a href="https://github.com/shridhar-1/rojisetu" target="_blank" rel="noopener noreferrer" class="icon-mini-link" aria-label="RojiSetu GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 11. Slope-Guard & Raksha Tech -->
+        <article class="glass-panel holo-shimmer tilt-card project-card" data-category="hardware web">
+          <div class="project-body">
+            <div style="display:flex; justify-content:space-between; margin-bottom: var(--space-6);">
+              <span class="welcome-tag welcome-tag--green">HAZARD &amp; CAMPUS</span>
+            </div>
+            <h2 class="project-title">Slope-Guard &amp; Campus Suite</h2>
+            <p class="project-desc">Terrain/landslide hazard awareness prototypes alongside Raksha Tech (fuel efficiency tooling) and the Hostel Complaint Tracking System.</p>
+            <div class="project-tags-footer">
+              <div class="project-tag-list"><span class="project-tag">Slope-Guard</span><span class="project-tag">Raksha Tech</span></div>
+              <a href="https://github.com/shridhar-1/Slope-guard" target="_blank" rel="noopener noreferrer" class="icon-mini-link" aria-label="Slope-Guard GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="pcb-divider" aria-hidden="true"><div class="pcb-line"><div class="pcb-pulse"></div></div><div class="pcb-node"></div></div>
+
+    <!-- Preserved ECE Lab Resources from shridharmadival.in -->
+    <section class="hud-section reveal-on-scroll visible">
+      <div class="glass-panel identity-panel" style="text-align: center;">
+        <p class="modal-kicker">// ACADEMIC PEER RESOURCES · AITM ECE</p>
+        <h2 class="validation-title" style="margin-bottom: var(--space-5);">ECE Lab Reference Notes</h2>
+        <p class="modal-body-copy" style="max-width: 620px; margin: 0 auto var(--space-9);">
+          Curated lab program sheets published on shridharmadival.in for fellow Electronics &amp; Communication Engineering students.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap: var(--space-7);">
+          <a href="https://shridharmadival.in/3---Counter%20Programs.pdf" target="_blank" rel="noopener noreferrer" class="outline-action-link outline-action-link--cyan">
+            <i class="fas fa-file-pdf" aria-hidden="true"></i> COUNTER PROGRAMS (PDF)
+          </a>
+          <a href="https://shridharmadival.in/4---C%20Programs.pdf" target="_blank" rel="noopener noreferrer" class="outline-action-link outline-action-link--green">
+            <i class="fas fa-file-code" aria-hidden="true"></i> EMBEDDED / C PROGRAMS (PDF)
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> SHRIDHAR MADIVAL ECE · <a href="index.html" style="color: var(--primary); text-decoration: none;">RETURN TO MAIN HUD</a></p>
+  </footer>
+
+  <div id="case-modal-backdrop" class="hud-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="case-modal-heading" aria-hidden="true">
+    <div class="glass-panel hud-modal-dialog">
+      <button type="button" id="case-modal-close" class="hud-modal-close" aria-label="Close modal">&times;</button>
+      <div id="case-modal-content"></div>
+    </div>
+  </div>
+
+  <script src="engine.js"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6128ec2ff3020c5',t:'MTc5NTc5NzQ0OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6128ec2ff3020c5',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
